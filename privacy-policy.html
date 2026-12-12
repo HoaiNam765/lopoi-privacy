@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chính sách quyền riêng tư – Lớp Ơi</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; line-height: 1.6; color: #171d1b; background: #f7faf8; }
+  h1 { color: #0e7c66; font-size: 1.8rem; }
+  h2 { color: #0e7c66; font-size: 1.2rem; margin-top: 2rem; }
+  a { color: #0e7c66; }
+  @media (prefers-color-scheme: dark) { body { background: #0f1513; color: #dee4e0; } h1, h2, a { color: #8bd6c0; } }
+</style>
+</head>
+<body>
+<h1>Chính sách quyền riêng tư – Lớp Ơi</h1>
+<p>Cập nhật lần cuối: 12/12/2026</p>
+<p>Lớp Ơi được thiết kế để <strong>không thu thập dữ liệu</strong>. Tài liệu này giải thích dữ liệu nào được xử lý, nằm ở đâu và quyền của bạn.</p>
+<h2>1. Dữ liệu bạn nhập vào ứng dụng</h2>
+<ul>
+<li>Thông tin lớp học, lịch học, học phí.</li>
+<li>Thông tin học sinh: họ tên, tên gọi, cách gọi phụ huynh, số điện thoại phụ huynh, ghi chú.</li>
+<li>Điểm danh, phiếu thu, các khoản thanh toán.</li>
+<li>Tài khoản ngân hàng nhận tiền của bạn (tên ngân hàng, số tài khoản, tên chủ tài khoản) – chỉ dùng để tạo mã QR chuyển khoản.</li>
+</ul>
+<p>Toàn bộ dữ liệu này <strong>chỉ được lưu trên thiết bị của bạn</strong>, trong cơ sở dữ liệu được <strong>mã hóa AES-256 (SQLCipher)</strong>. Khóa mã hóa được bảo vệ bởi Android Keystore và không rời khỏi thiết bị.</p>
+<h2>2. Chúng tôi không thu thập gì</h2>
+<ul>
+<li>Lớp Ơi <strong>không có máy chủ</strong> và không yêu cầu tài khoản. Mã của ứng dụng <strong>không gửi bất kỳ dữ liệu nào</strong> qua Internet.</li>
+<li>Không có quảng cáo, không có công cụ phân tích hành vi, không có SDK theo dõi.</li>
+<li>Nhà phát triển <strong>không thể xem</strong> dữ liệu của bạn.</li>
+<li>Quyền Internet có trong ứng dụng chỉ vì <strong>thư viện thanh toán Google Play</strong> cần nó. Thư viện này chỉ được kết nối khi bạn mở màn hình Premium hoặc đã mua Premium, và có thể gửi cho Google dữ liệu kỹ thuật về giao dịch theo <a href="https://policies.google.com/privacy">chính sách quyền riêng tư của Google</a>. Dữ liệu lớp học, học sinh, học phí không bao giờ được gửi đi.</li>
+</ul>
+<h2>3. Khi nào dữ liệu rời khỏi điện thoại</h2>
+<p>Chỉ khi chính bạn thực hiện:</p>
+<ul>
+<li><strong>Gửi phiếu báo học phí</strong>: ảnh phiếu và lời nhắn được chuyển sang ứng dụng bạn chọn (ví dụ Zalo, Messenger). Việc xử lý tiếp theo tuân theo chính sách của ứng dụng đó.</li>
+<li><strong>Sao lưu</strong>: tệp sao lưu được mã hóa bằng mật khẩu do bạn đặt (PBKDF2 + AES-256-GCM) và lưu tại nơi bạn chọn. Không có mật khẩu thì không ai mở được tệp.</li>
+<li><strong>Xuất CSV</strong> (Premium): tệp sổ doanh thu không mã hóa, lưu tại nơi bạn chọn.</li>
+</ul>
+<p>Ứng dụng tắt chế độ sao lưu tự động của Android để dữ liệu mã hóa không bị sao chép ra ngoài thiết bị.</p>
+<h2>4. Thanh toán</h2>
+<p>Gói Premium được mua qua <strong>Google Play Billing</strong>. Google xử lý thanh toán theo chính sách của Google; Lớp Ơi không nhận và không lưu thông tin thẻ hay tài khoản thanh toán của bạn. Ứng dụng chỉ nhận từ Google Play xác nhận giao dịch (đã được Google ký số) để mở khóa tính năng, và lưu trên máy một cờ cho biết đã xác minh Premium.</p>
+<h2>5. Dữ liệu của trẻ em</h2>
+<p>Lớp Ơi là công cụ dành cho người dạy (người lớn), không dành cho trẻ em sử dụng. Người dạy chịu trách nhiệm có sự đồng ý phù hợp của phụ huynh khi lưu thông tin học sinh, theo quy định về bảo vệ dữ liệu cá nhân tại Việt Nam. Vì dữ liệu chỉ nằm trên máy của người dạy và được mã hóa, Lớp Ơi giúp giảm rủi ro rò rỉ thông tin của các em.</p>
+<h2>6. Quyền của bạn</h2>
+<ul>
+<li><strong>Sửa, xóa từng mục</strong> ngay trong ứng dụng.</li>
+<li><strong>Xóa toàn bộ dữ liệu</strong>: Thêm → Cài đặt → Xóa toàn bộ dữ liệu. Thao tác này xóa vĩnh viễn cơ sở dữ liệu và khóa mã hóa trên máy.</li>
+<li>Gỡ cài đặt ứng dụng cũng xóa toàn bộ dữ liệu khỏi thiết bị.</li>
+</ul>
+<h2>7. Quyền ứng dụng sử dụng</h2>
+<ul>
+<li><strong>Thông báo</strong> (không bắt buộc): để nhắc lịch dạy. Bạn có thể từ chối.</li>
+<li><strong>Sinh trắc học/khóa màn hình</strong> (không bắt buộc): để khóa ứng dụng.</li>
+<li><strong>Internet / trạng thái mạng</strong>: chỉ thư viện Google Play Billing sử dụng khi mua hoặc khôi phục Premium.</li>
+<li>Không dùng quyền vị trí, danh bạ, camera, micro hay bộ nhớ.</li>
+</ul>
+<h2>8. Liên hệ</h2>
+<p>Email hỗ trợ: kinhduytam123@gmail.com</p>
+<p>Nếu chính sách thay đổi, phiên bản mới sẽ được cập nhật trong ứng dụng và trên trang chính sách công khai của Lớp Ơi.</p>
+</body>
+</html>
